@@ -1,0 +1,7 @@
+{
+  "n_observations": 30000,
+  "n_variables_brutes": 23,
+  "taux_defaut": 0.2212,
+  "modele_meilleure_auc": "random_forest",
+  "note": "Étude historique et pédagogique; le seuil 0,50 n'est pas une règle de décision."
+}
